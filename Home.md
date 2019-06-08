@@ -22,7 +22,7 @@
 
 让我们开始吧
 
-下载SHELL脚本（通过root用户运行） wget --no-check-certificate -qO ~/Network-Reinstall-System-Modify.sh 'https://tech.cxthhhhh.com/tech-tools/Network-Reinstall-System-Modify/Network-Reinstall-System-Modify.sh' && chmod a+x ~/Network-Reinstall-System-Modify.sh 安装系统（任选其一） 【安装Linux系统】 ①. 一键网络重装纯净CentOS 7（推荐） bash ~/Network-Reinstall-System-Modify.sh -CentOS_7
+下载SHELL脚本（通过root用户运行） wget --no-check-certificate -qO ~/Network-Reinstall-System-Modify.sh 'https://raw.githubusercontent.com/yangyansong/Network-Reinstall-System-Modify-DD-/master/Network-Reinstall-System-Modify.sh' && chmod a+x ~/Network-Reinstall-System-Modify.sh 安装系统（任选其一） 【安装Linux系统】 ①. 一键网络重装纯净CentOS 7（推荐） bash ~/Network-Reinstall-System-Modify.sh -CentOS_7
 
 ②. 一键网络重装纯净CentOS 6 bash ~/Network-Reinstall-System-Modify.sh -CentOS_6
 
